@@ -1,0 +1,5 @@
+print("Olá usuario, seja bem vindo!")
+nome=input("Qual o seu nome?")
+idade=input("Qual a sua idade?")
+peso=input("Qual o seu peso?")
+print("Bem vindo: ",nome,"Sua idade é ",idade,"e o seu peso é ",peso)
