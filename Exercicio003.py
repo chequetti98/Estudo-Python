@@ -1,0 +1,6 @@
+n1=input("Digite um numero: ")
+n2=input("Digite outro numero: ")
+soma=int(n1)+int(n2)
+print("A soma entre", n1, "e", n2, "é:", soma)
+print(type(n1), type(n2))
+print(" A Soma ente {} e {} é: {}". format(n1, n2, soma))
